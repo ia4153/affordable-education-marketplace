@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scholarship Finder | Affordable Education Marketplace</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <h1 class="brand">Affordable Education Marketplace</h1>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="listings.html">Find Teachers</a>
+          <a href="auth.html">Sign In</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container scholarships-layout">
+      <section class="filters">
+        <h2>Find Scholarships</h2>
+        <form id="scholarship-form" class="card stack">
+          <label>
+            Learning Level
+            <select name="level">
+              <option value="">Any</option>
+              <option value="undergraduate">Undergraduate</option>
+              <option value="professional">Professional</option>
+              <option value="bootcamp">Bootcamp</option>
+            </select>
+          </label>
+          <label>
+            Subject Focus
+            <select name="subject">
+              <option value="">Any</option>
+              <option value="education">Education</option>
+              <option value="stem">STEM</option>
+              <option value="technology">Technology</option>
+            </select>
+          </label>
+          <label>
+            Maximum Amount (USD)
+            <input type="number" name="maxAmount" min="0" step="100" />
+          </label>
+          <button type="submit" class="btn primary">Get Suggestions</button>
+        </form>
+      </section>
+
+      <section class="results">
+        <h2>Scholarship Suggestions</h2>
+        <div id="scholarship-results" class="stack"></div>
+        <p id="scholarship-empty" class="empty-state">
+          Fill out the filters to see curated scholarship opportunities.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p><a href="listings.html">Back to teacher listings</a></p>
+      </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/scholarships.js"></script>
+  </body>
+</html>
+
+
+

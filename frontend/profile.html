@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teacher Profile | Affordable Education Marketplace</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <h1 class="brand">Affordable Education Marketplace</h1>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="listings.html">Find Teachers</a>
+          <a href="auth.html">Sign In</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container profile-layout">
+      <section class="profile-summary">
+        <h2 id="teacher-name">Teacher Name</h2>
+        <p id="teacher-subjects">Subjects Taught</p>
+        <p id="teacher-rate">Hourly Rate: —</p>
+        <p id="teacher-rating">Rating: —</p>
+        <p id="teacher-location">Location: —</p>
+        <button id="inquiry-button" class="btn primary">Message Teacher</button>
+      </section>
+
+      <section class="profile-detail">
+        <article>
+          <h3>About</h3>
+          <p id="teacher-bio">
+            This profile page will populate after selecting a teacher from the
+            listings page.
+          </p>
+        </article>
+
+        <article>
+          <h3>Courses</h3>
+          <div id="course-list" class="grid course-grid"></div>
+        </article>
+
+        <article>
+          <h3>Reviews</h3>
+          <div id="review-list" class="stack"></div>
+          <p id="review-empty-state" class="empty-state">
+            No reviews yet. Be the first to share your learning experience!
+          </p>
+          <form id="review-form" class="card stack">
+            <h4>Share Your Experience</h4>
+            <label>
+              Rating
+              <select name="rating" required>
+                <option value="">Select</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Good</option>
+                <option value="3">3 - Average</option>
+                <option value="2">2 - Below Average</option>
+                <option value="1">1 - Poor</option>
+              </select>
+            </label>
+            <label>
+              Comment
+              <textarea
+                name="comment"
+                rows="3"
+                placeholder="What did you appreciate or wish was better?"
+              ></textarea>
+            </label>
+            <button type="submit" class="btn primary">Submit Review</button>
+            <p id="review-feedback" class="form-feedback"></p>
+          </form>
+        </article>
+      </section>
+
+      <dialog id="inquiry-dialog">
+        <form id="inquiry-form" method="dialog">
+          <h3>Send an Inquiry</h3>
+          <p class="hint">
+            Ask about availability, packages, or scheduling. Your contact
+            details will be shared with the teacher.
+          </p>
+          <textarea
+            name="message"
+            rows="4"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+          <div class="dialog-actions">
+            <button type="submit" class="btn primary">Send</button>
+            <button type="button" class="btn secondary" id="close-inquiry">
+              Cancel
+            </button>
+          </div>
+        </form>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Looking for more options? <a href="listings.html">Back to listings</a>.</p>
+      </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/profile.js"></script>
+  </body>
+</html>
+

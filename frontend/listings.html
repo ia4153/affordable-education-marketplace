@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Find Teachers | Affordable Education Marketplace</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <h1 class="brand">Affordable Education Marketplace</h1>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="listings.html" class="active">Find Teachers</a>
+          <a href="auth.html">Sign In</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container listings-layout">
+      <aside class="filters">
+        <h2>Filter Results</h2>
+        <form id="filter-form">
+          <label>
+            Subject
+            <input type="text" name="subject" placeholder="e.g. math" />
+          </label>
+          <label>
+            City
+            <input type="text" name="city" placeholder="e.g. Chicago" />
+          </label>
+          <label>
+            Min Hourly Rate
+            <input type="number" name="minFee" min="0" step="5" />
+          </label>
+          <label>
+            Max Hourly Rate
+            <input type="number" name="maxFee" min="0" step="5" />
+          </label>
+          <label>
+            Minimum Rating
+            <select name="minRating">
+              <option value="">Any</option>
+              <option value="3">3+</option>
+              <option value="4">4+</option>
+              <option value="4.5">4.5+</option>
+            </select>
+          </label>
+          <label>
+            Available Online
+            <select name="availableOnline">
+              <option value="">Any</option>
+              <option value="true">Yes</option>
+              <option value="false">No</option>
+            </select>
+          </label>
+          <fieldset>
+            <legend>Distance</legend>
+            <label>
+              Your Latitude
+              <input type="number" name="lat" step="0.0001" />
+            </label>
+            <label>
+              Your Longitude
+              <input type="number" name="lng" step="0.0001" />
+            </label>
+            <label>
+              Radius (km)
+              <input type="number" name="radiusKm" step="1" min="1" />
+            </label>
+          </fieldset>
+          <label>
+            Sort By
+            <select name="sort">
+              <option value="rating">Highest Rated</option>
+              <option value="fee">Lowest Fee</option>
+              <option value="distance">Nearest</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn primary">Apply Filters</button>
+        </form>
+      </aside>
+
+      <section class="results">
+        <div class="results-header">
+          <h2>Teacher Listings</h2>
+          <p id="results-count">Showing 0 results</p>
+        </div>
+
+        <div id="teacher-grid" class="grid teacher-grid"></div>
+        <div id="teacher-empty-state" class="empty-state" hidden>
+          <p>No teachers matched your filters. Try adjusting your criteria.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Need help deciding? <a href="scholarships.html">Find scholarships</a>.</p>
+      </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/listings.js"></script>
+  </body>
+</html>
+
+
+
